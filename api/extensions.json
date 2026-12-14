@@ -47,6 +47,27 @@
       "keywords": ["quadlets", "podman", "podlet", "systemd"],
       "versions": [
         {
+          "version": "0.13.0",
+          "podmanDesktopVersion": "^1.22.0",
+          "preview": false,
+          "lastUpdated": "2026-10-12T00:00:00Z",
+          "ociUri": "ghcr.io/podman-desktop/pd-extension-quadlet:0.13.0",
+          "files": [
+            {
+              "assetType": "icon",
+              "data": "https://redhat-developer.github.io/podman-desktop-catalog/api/extensions/podman-desktop/podman-quadlet/0.13.0/icon.png"
+            },
+            {
+              "assetType": "README",
+              "data": "https://redhat-developer.github.io/podman-desktop-catalog/api/extensions/podman-desktop/podman-quadlet/0.13.0/README.md"
+            },
+            {
+              "assetType": "LICENSE",
+              "data": "https://redhat-developer.github.io/podman-desktop-catalog/api/extensions/podman-desktop/podman-quadlet/0.13.0/LICENSE"
+            }
+          ]
+        },
+        {
           "version": "0.12.0",
           "preview": false,
           "lastUpdated": "2026-01-26T00:00:00Z",
